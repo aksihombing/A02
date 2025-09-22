@@ -40,16 +40,16 @@ IS117 - Assignment 2 for GitHub setup
 <h2> Part 2: Glossary to include these terms in a bulleted list</h2>
 Bold each of the Glossary words as you use them.  Bold ONLY the glossary word.
 
-**Branch** -
-**Clone** -
-**Commit** -
-**Fetch** -
-**GIT** -
+**Branch** - A line of development within a repository. Typically, there is a Master branch for all universal changes and additional miscellaneous branches for modification and testing without altering the main development line.
+**Clone** - A copy of an entire repository and its branches, including all of its files.
+**Commit** - A method to save all progress on the local repository branch. Requires a "Push" to commit changes to the repository to the master branch.
+**Fetch** - 
+**GIT** - 
 **Github** -
 **Merge** -
 **Merge Conflict** -
-**Push** -
-**Pull** -
+**Push** - A method to save all changes and update the master branch with the changes made on the local repository.
+**Pull** - A method to update the local repository with the updated master branch and its changes.
 **Remote** -
-**Repository** -
+**Repository** - A directory of files for development in a project.
 
