@@ -37,6 +37,23 @@ IS117 - Assignment 2 for GitHub setup
   <li>Commit and push changes to update the repository</li>
 </ol>
 
+**UPDATING THE REPOSITORY**
+<ol>
+  <li>When making changes to the local repository, use WebStorm or GitBASH to commit updates.</li>
+  <li>For GitBASH/CLI:</li>
+  <ol>
+    <li>"git add ." --> Adds all file changes to the next local repository update</li>
+    <li>"git commit -am 'description_of_changes'" --> Finalizes added updated changes to the local repository.</li>
+    <li>"git push" --> Updates the master branch, often located via GitHub, with all the local changes.</li>
+  </ol>
+  <li>For WebStorm</li>
+  <ol>
+    <li>Click the "master" branch icon on the top left of the navigation bar</li>
+    <li>Navigate down the dropdown and select "Commit" to commit changes and add a message.</li>
+    <li>Navigate to the "master" branch icon again and select "push" to update the master branch.</li>
+  </ol>
+</ol>
+
 <h2> Part 2: Glossary to include these terms in a bulleted list</h2>
 Bold each of the Glossary words as you use them.  Bold ONLY the glossary word.
 
