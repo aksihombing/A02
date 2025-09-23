@@ -41,15 +41,28 @@ IS117 - Assignment 2 for GitHub setup
 Bold each of the Glossary words as you use them.  Bold ONLY the glossary word.
 
 **Branch** - A line of development within a repository. Typically, there is a Master branch for all universal changes and additional miscellaneous branches for modification and testing without altering the main development line.
+
 **Clone** - A copy of an entire repository and its branches, including all of its files.
-**Commit** - A method to save all progress on the local repository branch. Requires a "Push" to commit changes to the repository to the master branch.
-**Fetch** - 
-**GIT** - 
-**Github** -
-**Merge** -
-**Merge Conflict** -
+
+**Commit** - A git command to save all progress on the local repository branch. Requires a "Push" to commit changes to the repository to the master branch.
+
+**Fetch** - A git command to gather changes and updates completed by other people without combining the branches.
+
+**GIT** - A version control system allowing programmers and developers to work on a project together and track changes, bugs, and versions.
+
+**Github** - A cloud-based GIT platform to host repositories and allow developers to work on projects together and track changes.
+
+**Merge** - Combines different version histories together in a project.
+
+**Merge Conflict** - A compatibility error that occurs when trying to merge branches.
+
 **Push** - A method to save all changes and update the master branch with the changes made on the local repository.
+
 **Pull** - A method to update the local repository with the updated master branch and its changes.
-**Remote** -
-**Repository** - A directory of files for development in a project.
+
+**Remote** - A GIT command that is used to reference and manage repositories that exist elsewhere. In GitHub, "git remote -v" most often references the GitHub cloud repository, where any local pushes will be updated into.
+
+**Repository** - A directory of files for development in a project to store files, code, and revision history,
+
+SOURCE : [GitHub Docs](https://docs.github.com/en)
 
