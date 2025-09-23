@@ -2,7 +2,7 @@
 IS117 - Assignment 2 for GitHub setup
 
 <h2>PART 1: Directions on Using Webstorm</h2>
-
+<https://www.jetbrains.com/academy/student-pack/>
 **GIT INSTRUCTIONS**
 <ol>
   <li>Download [Git](https://git-scm.com/downloads) for your device</li>
@@ -12,12 +12,9 @@ IS117 - Assignment 2 for GitHub setup
   <li>Complete installation</li>
   <li>Open GitBASH and enter "git --version" to verify installation</li>
 </ol>
-<https://www.jetbrains.com/academy/student-pack/>
-[Git](https://www.jetbrains.com/academy/student-pack/)
-[Git](https://www.jetbrains.com/academy/student-pack)
 **GITHUB INSTRUCTIONS**
 <ol>
-  <li>Create [GitHub account](https://github.com/)</li>
+  <li>Create [GitHub account](https://github.com/) </li>
   <li>Select the + (Plus sign) to create a new repository</li>
   <li>Enter Repository Name</li>
   <li>Give the repository a brief description (i.e. what it will be used for)</li>
@@ -28,11 +25,11 @@ IS117 - Assignment 2 for GitHub setup
 
 **WEBSTORM INSTRUCTIONS**
  <ol>
-  <li>Sign up for and download [Webstorm Student Edition](https://www.jetbrains.com/student/)</li>
+  <li>Sign up for and download [Webstorm Student Edition](https://www.jetbrains.com/student/) </li>
   <li>Open Settings > Version Control > Github</li>
   <li>Add Github account and log in as needed</li>
   <li>Navigate to Settings > Version Control > Git</li>
-  <li>Ensure that the Path to Git Executable is set (it should be automatically detected)</li>
+  <li>Ensure that the Path to Git Executable is set (it should be automatically detected) </li>
   <li>Close Settings</li>
   <li>Clone repository from GitHub</li>
   <li>Edit files as needed</li>
