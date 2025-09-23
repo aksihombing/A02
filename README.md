@@ -5,7 +5,7 @@ IS117 - Assignment 2 for GitHub setup
 
 **GIT INSTRUCTIONS**
 <ol>
-  <li>Download [Git] for your device(https://git-scm.com/downloads)</li>
+  <li>Download [Git](https://git-scm.com/downloads) for your device</li>
   <li>Configure installation prompts</li>
   <li>Customize install location, if necessary</li>
   <li>Set default editor</li>
