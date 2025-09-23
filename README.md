@@ -5,17 +5,19 @@ IS117 - Assignment 2 for GitHub setup
 
 **GIT INSTRUCTIONS**
 <ol>
-  <li>Download [Git](<https://git-scm.com/downloads>) for your device</li>
+  <li>Download [Git](https://git-scm.com/downloads) for your device</li>
   <li>Configure installation prompts</li>
   <li>Customize install location, if necessary</li>
   <li>Set default editor</li>
   <li>Complete installation</li>
   <li>Open GitBASH and enter "git --version" to verify installation</li>
 </ol>
-
+<https://www.jetbrains.com/academy/student-pack/>
+[Git](https://www.jetbrains.com/academy/student-pack/)
+[Git](https://www.jetbrains.com/academy/student-pack)
 **GITHUB INSTRUCTIONS**
 <ol>
-  <li>Create [GitHub account](<https://github.com/>)</li>
+  <li>Create [GitHub account](https://github.com/)</li>
   <li>Select the + (Plus sign) to create a new repository</li>
   <li>Enter Repository Name</li>
   <li>Give the repository a brief description (i.e. what it will be used for)</li>
@@ -26,7 +28,7 @@ IS117 - Assignment 2 for GitHub setup
 
 **WEBSTORM INSTRUCTIONS**
  <ol>
-  <li>Sign up for and download [Webstorm Student Edition](<https://www.jetbrains.com/student/>)</li>
+  <li>Sign up for and download [Webstorm Student Edition](https://www.jetbrains.com/student/)</li>
   <li>Open Settings > Version Control > Github</li>
   <li>Add Github account and log in as needed</li>
   <li>Navigate to Settings > Version Control > Git</li>
