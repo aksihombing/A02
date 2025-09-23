@@ -2,7 +2,7 @@
 IS117 - Assignment 2 for GitHub setup
 
 <h2>PART 1: Directions on Using Webstorm</h2>
-<https://www.jetbrains.com/academy/student-pack/>
+  
 **GIT INSTRUCTIONS**
 <ol>
   <li>Download <a href="https://git-scm.com/downloads">Git</a> for your device</li>
@@ -12,6 +12,7 @@ IS117 - Assignment 2 for GitHub setup
   <li>Complete installation</li>
   <li>Open GitBASH and enter "git --version" to verify installation</li>
 </ol>
+  
 **GITHUB INSTRUCTIONS**
 <ol>
   <li>Create <a href="https://github.com/">GitHub Account</a> </li>
